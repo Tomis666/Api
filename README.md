@@ -1,5 +1,4 @@
-# Evaluación 04 - JSONPlaceholder
-
+api
 Programa de consola en Python que utiliza una API de prueba. Basado en el código entregado por el profesor.
 
 ## Ejecutar
